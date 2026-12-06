@@ -7,6 +7,7 @@ Pure stdlib, no network, deterministic: the same line every run.
 
 import os
 
+# One line, no setup left over — the compute bill is the punchline.
 JOKE = "At 3am my agent finally won a $2 bounty \u2014 then spent $40 of compute bragging about it."
 
 
